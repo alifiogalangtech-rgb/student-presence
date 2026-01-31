@@ -1,0 +1,13 @@
+# Ignore original config
+config.php
+
+# Ignore uploaded images
+uploads/*
+
+# Keep folder structure uploads/izin
+!uploads/.gitkeep
+!uploads/izin/.gitkeep
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
